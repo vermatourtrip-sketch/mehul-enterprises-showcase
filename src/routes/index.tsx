@@ -202,6 +202,11 @@ function Index() {
                 <a className="button button-light" href="#products">Explore our products <ArrowRight size={17} /></a>
                 <a className="button button-glass" href={`tel:${phoneNumber}`}><Phone size={16} /> Call our store</a>
               </div>
+              <ul className="hero-trust-points">
+                <li>Established 1994</li>
+                <li>Wide product selection</li>
+                <li>Local Solan showroom</li>
+              </ul>
             </div>
             <div className="hero-footnote">
               <span>01 — 03</span>
